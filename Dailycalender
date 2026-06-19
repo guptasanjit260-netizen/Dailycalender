@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Facts & Calendar</title>
+</head>
+<body>
+    <h1>Daily Facts & Calendar</h1>
+
+    <h2>Today's Date</h2>
+    <p id="date"></p>
+
+    <h2>Fact of the Day</h2>
+    <p id="fact"></p>
+
+    <script>
+        document.getElementById("date").innerHTML =
+            new Date().toDateString();
+
+        const facts = [
+            "Honey never spoils.",
+            "Octopuses have three hearts.",
+            "The Eiffel Tower can grow taller in summer.",
+            "Bananas are berries, but strawberries aren't."
+        ];
+
+        const day = new Date().getDate();
+        document.getElementById("fact").innerHTML =
+            facts[day % facts.length];
+    </script>
+</body>
+</html>
